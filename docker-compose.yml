@@ -1,6 +1,6 @@
 services:
   victoriametrics:
-    image: victoriametrics/victoria-metrics:v1.122.1
+    image: victoriametrics/victoria-metrics:v1.136.0
     container_name: gt-victoriametrics
     ports:
       - "127.0.0.1:8428:8428"
@@ -13,7 +13,7 @@ services:
     restart: unless-stopped
 
   victorialogs:
-    image: victoriametrics/victoria-logs:v1.45.0-victorialogs
+    image: victoriametrics/victoria-logs:v1.47.0
     container_name: gt-victorialogs
     ports:
       - "127.0.0.1:9428:9428"
